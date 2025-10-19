@@ -1,0 +1,17 @@
+
+
+
+For Hero section go to hyperui.dev -> then banner
+For Authentication - Go to clerk.com
+Then install clerk
+provide env by creating file and copy it
+
+go to shadcn.com for ui of progress download it in npm
+
+go to gemini ai dev for prompt video
+first install npm install @google/genai then copy the code from their in js 
+
+orm.drizzle.team  helps in access data save our course layer output
+go to documentaion-> neon postgress install it
+copy the http code of neon
+go to neon.tech for service provider as to take database link 
